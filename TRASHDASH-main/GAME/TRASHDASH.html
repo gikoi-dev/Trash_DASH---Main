@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WELCOME TO TRASHDASH!</title>
+    <link rel="stylesheet" href="TRASHDASH.css">
+</head>
+<body>
+    <div class="frame">
+        <div class="playarea">
+
+            <button id="startbutton">PRESS TO START</button>
+
+            <div class="statscontainer">
+            <span class="livescontainer">
+                <img src="ELEMENTS/UIELEMENTS/heart-card.png" alt="" class="life"><img src="ELEMENTS/UIELEMENTS/heart-card.png" alt="" class="life"><img src="ELEMENTS/UIELEMENTS/heart-card.png" alt="" class="life"><img src="ELEMENTS/UIELEMENTS/heart-card.png" alt="" class="life"><img src="ELEMENTS/UIELEMENTS/heart-card.png" alt="" class="life">
+            </span>
+            <div class="scoring">
+                <h2 class="time">TIME: 30</h2>
+                <h2 class="pointer">POINTS: 0</h2>
+            </div>
+            
+            <img class="setting" src="ELEMENTS/UIELEMENTS/settings.png">
+            </img>
+            </div>
+            <div class="binscontainer">
+                <img src="ELEMENTS/BINS/BIODEGRADABLEBIN.png" alt="" class="bins" data-type="bio">
+                <img src="ELEMENTS/BINS/NON-BIODEGRADABLEBIN.png" alt="" class="bins" data-type="non">
+                <img src="ELEMENTS/BINS/HAZARDOUSBIN.png" alt="" class="bins" data-type="haz">
+            </div>
+        </div>
+    </div>
+
+    <!-- Settings Modal -->
+    <div id="settingsPanel" class="settings-panel">
+      <div class="settings-box">
+        <h2>Game Settings</h2>
+
+        <label>Music Volume</label>
+        <input type="range" id="musicVolume" min="0" max="1" step="0.01" value="0.5">
+
+        <label>Sound Effects Volume</label>
+        <input type="range" id="sfxVolume" min="0" max="1" step="0.01" value="0.8">
+
+        <h3>How to Play</h3>
+        <ul class="guides">
+          <li>Catch trash using the correct bin.</li>
+          <li>Red Bin = Biodegradable</li>
+          <li>Blue Bin = Non-biodegradable</li>
+          <li>Green Bin = Hazardous</li>
+          <li>If trash falls on the ground = lose a life ❤️</li>
+          <li>+2 points for correct sorting</li>
+          <li>-1 point for incorrect sorting</li>
+          <li>+10 seconds for correct drop</li>
+          <li>-5 seconds for incorrect drop</li>
+        </ul>
+
+        <button id="closeSettings" class="close-btn">Close</button>
+      </div>
+    </div>
+
+    <script src="TRASHDASH.js"></script>
+</body>
+</html>
